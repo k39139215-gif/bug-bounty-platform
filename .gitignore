@@ -1,0 +1,17 @@
+# Dependencies & Build
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+dist-ssr/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Logs & Environment
+*.log
+.env
+.env.local
